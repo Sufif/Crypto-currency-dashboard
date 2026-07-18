@@ -12,7 +12,6 @@ The **Crypto Dashboard** is an interactive Power BI report that provides insight
 
 **https://app.powerbi.com/reportEmbed?reportId=9138ce08-4ad6-4faa-a3a4-80310a7da1bb&autoAuth=true&ctid=56c1d497-700b-49cf-8f8d-3dd6b20d522f**
 
-> **Note:** You may need to sign in with a Microsoft account if the report isn't publicly accessible.
 
 ---
 
