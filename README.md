@@ -93,19 +93,6 @@ Or simply view the online version using the **Live Dashboard** link above.
 
 ---
 
-## 📸 Dashboard Preview
-
-> Add screenshots of your dashboard here.
-
-Example:
-
-```
-images/dashboard-overview.png
-images/market-analysis.png
-```
-
----
-
 ## 📚 Skills Demonstrated
 
 - Data Cleaning
